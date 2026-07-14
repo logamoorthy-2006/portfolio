@@ -1,0 +1,93 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    background-color: rgb(24, 18, 18);
+    border-color: whitesmoke;
+    border-top: 10px;
+    border-left: 8px;
+    border-right: 8px;
+    border-style: solid;
+    position: fixed;
+    width: 98%;
+    top: 0;
+
+}
+nav{
+    display: flex;
+    gap: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bolder;
+}
+#name{
+    padding-left: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+#about_p{
+    font-size: 30px;
+    color:rgb(255, 255, 255);
+    text-wrap: balance;
+}
+#profile_img{
+    width: 300px;
+    border-radius: 300px;
+    height:300px;
+    margin-right: 100px;
+}
+#about{
+    display: flex;
+    color: white;
+    padding-top: 100px;
+}
+#skills,#Projects,#Education{
+    color: white;
+}
+body{
+    background-color: black;
+
+}
+#name_logo{
+    width: 70px;
+}
+#skills{
+    display: flex;
+    justify-content: space-evenly;
+}
+._skills{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+#projects{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+#project1{
+    border-color: rgb(110, 109, 109);
+    border-style: solid;
+    border-width: 0.1px;
+    box-shadow: 0px 2px rgb(110, 109, 109);
+    margin-left: 250px;
+    margin-right: 400px;
+}
+#project2{
+   border-color: rgb(110, 109, 109);
+    border-style: solid;
+    border-width: 0.1px;
+    box-shadow: 0px 2px rgb(110, 109, 109);
+    margin-left: 250px;
+    margin-right: 400px; 
+}
+.project_links{
+    display: flex;
+    justify-content: space-between;
+
+}
